@@ -4,128 +4,217 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<Pane fx:id="pane" prefHeight="295.0" prefWidth="330.0" style="-fx-background-color: #1f1f1f;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.pnrl.basiccalculatorfx.CalculatorController">
-   <children>
-      <TextField fx:id="textField" alignment="CENTER_RIGHT" editable="false" layoutX="15.0" layoutY="15.0" prefHeight="50.0" prefWidth="300.0" style="-fx-background-color: #595959;                  -fx-text-fill: white;">
-         <font>
-            <Font name="Berlin Sans FB" size="17.0" />
-         </font></TextField>
-      <Button fx:id="bt1" contentDisplay="CENTER" layoutX="25.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="1" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt2" contentDisplay="CENTER" layoutX="70.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="2" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt3" contentDisplay="CENTER" layoutX="115.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="3" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt4" contentDisplay="CENTER" layoutX="25.0" layoutY="170.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="4" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt5" contentDisplay="CENTER" layoutX="70.0" layoutY="170.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="5" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt6" contentDisplay="CENTER" layoutX="115.0" layoutY="170.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="6" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt7" contentDisplay="CENTER" layoutX="25.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="7" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt8" contentDisplay="CENTER" layoutX="70.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="8" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt9" contentDisplay="CENTER" layoutX="115.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="9" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="bt0" contentDisplay="CENTER" layoutX="25.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="0" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btDot" contentDisplay="CENTER" layoutX="70.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="." textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btEquals" contentDisplay="CENTER" layoutX="265.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleBtEquals" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #a97af5; -fx-text-fill: white;" text="=" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btSummation" contentDisplay="CENTER" layoutX="265.0" layoutY="90.0" mnemonicParsing="false" onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="+" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btSubtract" contentDisplay="CENTER" layoutX="265.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="-" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btMultiply" contentDisplay="CENTER" layoutX="265.0" layoutY="170.0" mnemonicParsing="false" onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="*" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btDivision" contentDisplay="CENTER" layoutX="265.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="/" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btRemainder" contentDisplay="CENTER" layoutX="220.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="\%" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btPower" contentDisplay="CENTER" layoutX="220.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="xʸ" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btSquare" contentDisplay="CENTER" layoutX="175.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleBtSquare" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="x²" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btSqrt" contentDisplay="CENTER" layoutX="175.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleBtSqrt" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="√" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btAbsolute" contentDisplay="CENTER" layoutX="220.0" layoutY="170.0" mnemonicParsing="false" onAction="#handleBtAbsolute" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="|x|" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btFactorial" contentDisplay="CENTER" layoutX="220.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleBtFactorial" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="x!" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btInverse" contentDisplay="CENTER" layoutX="175.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleBtInverse" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="1/x" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btSign" contentDisplay="CENTER" layoutX="175.0" layoutY="170.0" mnemonicParsing="false" onAction="#handleBtSign" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="-/+" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="16.0" />
-         </font></Button>
-      <Button fx:id="btEuler" contentDisplay="CENTER" layoutX="175.0" layoutY="90.0" mnemonicParsing="false" onAction="#handleBtEuler" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="e" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btPi" contentDisplay="CENTER" layoutX="220.0" layoutY="90.0" mnemonicParsing="false" onAction="#handleBtPi" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #595959; -fx-text-fill: white;" text="π" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="15.0" />
-         </font></Button>
-      <Button fx:id="btClear" contentDisplay="CENTER" layoutX="98.0" layoutY="90.0" mnemonicParsing="false" onAction="#handleBtClear" prefHeight="30.0" prefWidth="55.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="Clear" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="12.0" />
-         </font></Button>
-      <Button fx:id="btRound" accessibleRole="BUTTON" contentDisplay="CENTER" layoutX="25.0" layoutY="90.0" mnemonicParsing="false" onAction="#handleBtRound" prefHeight="30.0" prefWidth="55.0" style="-fx-text-fill: white; -fx-background-color: #444444;" text="Round" textAlignment="CENTER">
-         <font>
-            <Font name="Berlin Sans FB" size="12.0" />
-         </font></Button>
-      <Button fx:id="btTheme" layoutX="115.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleBtTheme" prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #444444; -fx-text-fill: white;" text="♡" textAlignment="CENTER">
-         <font>
-            <Font size="15.0" />
-         </font>
-      </Button>
-   </children>
+<Pane fx:id="pane" prefHeight="295.0" prefWidth="330.0" style="-fx-background-color: #1f1f1f;"
+      xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.pnrl.basiccalculatorfx.CalculatorController">
+   <TextField fx:id="textField" alignment="CENTER_RIGHT" editable="false" layoutX="15.0" layoutY="15.0"
+              prefHeight="50.0" prefWidth="300.0"
+              style="-fx-background-color: #595959;                  -fx-text-fill: white;">
+      <font>
+         <Font name="Berlin Sans FB" size="17.0"/>
+      </font>
+   </TextField>
+   <Button fx:id="bt1" contentDisplay="CENTER" layoutX="25.0" layoutY="130.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="1" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt2" contentDisplay="CENTER" layoutX="70.0" layoutY="130.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="2" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt3" contentDisplay="CENTER" layoutX="115.0" layoutY="130.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="3" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt4" contentDisplay="CENTER" layoutX="25.0" layoutY="170.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="4" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt5" contentDisplay="CENTER" layoutX="70.0" layoutY="170.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="5" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt6" contentDisplay="CENTER" layoutX="115.0" layoutY="170.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="6" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt7" contentDisplay="CENTER" layoutX="25.0" layoutY="210.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="7" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt8" contentDisplay="CENTER" layoutX="70.0" layoutY="210.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="8" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt9" contentDisplay="CENTER" layoutX="115.0" layoutY="210.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="9" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="bt0" contentDisplay="CENTER" layoutX="25.0" layoutY="250.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="0" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btDot" contentDisplay="CENTER" layoutX="70.0" layoutY="250.0" mnemonicParsing="false"
+           onAction="#handleNumberButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="." textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btEquals" contentDisplay="CENTER" layoutX="265.0" layoutY="250.0" mnemonicParsing="false"
+           onAction="#handleBtEquals" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #a97af5; -fx-text-fill: white;" text="=" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btSummation" contentDisplay="CENTER" layoutX="265.0" layoutY="90.0" mnemonicParsing="false"
+           onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="+" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btSubtract" contentDisplay="CENTER" layoutX="265.0" layoutY="130.0" mnemonicParsing="false"
+           onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="-" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btMultiply" contentDisplay="CENTER" layoutX="265.0" layoutY="170.0" mnemonicParsing="false"
+           onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="*" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btDivision" contentDisplay="CENTER" layoutX="265.0" layoutY="210.0" mnemonicParsing="false"
+           onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="/" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btRemainder" contentDisplay="CENTER" layoutX="220.0" layoutY="250.0" mnemonicParsing="false"
+           onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="\%" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btPower" contentDisplay="CENTER" layoutX="220.0" layoutY="130.0" mnemonicParsing="false"
+           onAction="#handleOperatorButtons" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="xʸ" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btSquare" contentDisplay="CENTER" layoutX="175.0" layoutY="130.0" mnemonicParsing="false"
+           onAction="#handleBtSquare" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="x²" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btSqrt" contentDisplay="CENTER" layoutX="175.0" layoutY="210.0" mnemonicParsing="false"
+           onAction="#handleBtSqrt" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="√" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btAbsolute" contentDisplay="CENTER" layoutX="220.0" layoutY="170.0" mnemonicParsing="false"
+           onAction="#handleBtAbsolute" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="|x|" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btFactorial" contentDisplay="CENTER" layoutX="220.0" layoutY="210.0" mnemonicParsing="false"
+           onAction="#handleBtFactorial" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="x!" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btInverse" contentDisplay="CENTER" layoutX="175.0" layoutY="250.0" mnemonicParsing="false"
+           onAction="#handleBtInverse" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="1/x" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btSign" contentDisplay="CENTER" layoutX="175.0" layoutY="170.0" mnemonicParsing="false"
+           onAction="#handleBtSign" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="-/+" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="16.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btEuler" contentDisplay="CENTER" layoutX="175.0" layoutY="90.0" mnemonicParsing="false"
+           onAction="#handleBtEuler" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="e" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btPi" contentDisplay="CENTER" layoutX="220.0" layoutY="90.0" mnemonicParsing="false"
+           onAction="#handleBtPi" prefHeight="30.0" prefWidth="40.0"
+           style="-fx-background-color: #595959; -fx-text-fill: white;" text="π" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="15.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btClear" contentDisplay="CENTER" layoutX="98.0" layoutY="90.0" mnemonicParsing="false"
+           onAction="#handleBtClear" prefHeight="30.0" prefWidth="55.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="Clear" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="12.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btRound" accessibleRole="BUTTON" contentDisplay="CENTER" layoutX="25.0" layoutY="90.0"
+           mnemonicParsing="false" onAction="#handleBtRound" prefHeight="30.0" prefWidth="55.0"
+           style="-fx-text-fill: white; -fx-background-color: #444444;" text="Round" textAlignment="CENTER">
+      <font>
+         <Font name="Berlin Sans FB" size="12.0"/>
+      </font>
+   </Button>
+   <Button fx:id="btTheme" layoutX="115.0" layoutY="250.0" mnemonicParsing="false" onAction="#handleBtTheme"
+           prefHeight="30.0" prefWidth="40.0" style="-fx-background-color: #444444; -fx-text-fill: white;" text="♡"
+           textAlignment="CENTER">
+      <font>
+         <Font size="15.0"/>
+      </font>
+   </Button>
 </Pane>
